@@ -11,13 +11,13 @@ export const projects = [
     limit: 'Work in progress. Nutrition estimates are AI-generated and not medical advice.',
   },
   {
-    t: 'Order-to-Audit', tag: 'One order, followed all the way to its audit trail.', cat: ['Full stack'],
-    d: 'A full-stack project I built for my NIT Tiruchirappalli Centre for Digital Infrastructure internship application, using what I learned at Marcello.',
-    steps: ['Place an order', 'Process and record it', 'Log every change', 'Audit the history'],
-    tags: ['Full stack', 'Internship project'],
-    repo: '', // paste the GitHub URL, e.g. 'https://github.com/hariharan1731/my-fit'
+    t: 'Order-to-Audit', tag: 'From a salesman\'s order to a full audit trail.', cat: ['Full stack'],
+    d: 'An individual project for my NIT Tiruchirappalli Centre for Digital Infrastructure internship shortlisting: orders, production and inventory for a food manufacturer, with role-based access, GST costing and monthly PDF and Excel reports.',
+    steps: ['Salesman captures an order', 'Production runs from a shared recipe', 'Inventory and GST costing update', 'Every change is audit-logged'],
+    tags: ['Java 21', 'Spring Boot', 'PostgreSQL', 'Thymeleaf', 'Docker'],
+    repo: '', // paste the GitHub URL, e.g. 'https://github.com/hariharan1731/order-to-audit'
     live: '', // optional live demo URL
-    limit: 'Built for my application. No selection outcome is claimed.',
+    limit: 'Built for the internship shortlisting. Not a live product.',
   },
   {
     t: 'EV slot booking app', tag: 'Book a charger before you reach it.', cat: ['Mobile', 'Full stack'],
@@ -64,6 +64,7 @@ export const skills = {
 }
 
 export const wins = [
+  { t: 'NIT Tiruchirappalli CDI internship', s: 'Software Developer Intern, Winter 2026 (provisional)', b: 'Provisionally selected for the Centre for Digital Infrastructure winter internship at NIT Tiruchirappalli, after the Order-to-Audit shortlisting project. The selection is provisional.' },
   { t: 'IEEE Student Member', s: 'IEEE Region 10, Madras Section', b: 'Active IEEE student membership, which I used for the EPICS in IEEE proposal below.' },
   { t: 'EPICS in IEEE: CareBot proposal', s: 'With Kailash R, Navin B and Vinson S', b: 'Proposed an assistive mobility project with Sree Sai Saran Trust in Sri Rangam, Tiruchirappalli as the community partner. Faculty advisor: Dr. Dhanasekaran K. This is a proposal, not an award.' },
   { t: 'Marcello internship', s: 'Full-stack developer, 15 Jun – 14 Jul 2026', b: 'A one-month internship.', link: '' } // paste the certificate URL in link,
