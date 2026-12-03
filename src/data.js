@@ -6,7 +6,7 @@ export const projects = [
     d: 'A personal iPhone app that logs meals from a photo or a sentence, pulls Fitbit Air data through Apple Health, and records workout weights and sets.',
     steps: ['Snap or type a meal', 'AI estimates nutrition', 'Apple Health adds activity', 'Daily totals and workout log'],
     tags: ['iOS', 'Swift', 'Gemini free tier', 'Apple Health'],
-    repo: 'https://github.com/hariharan1731/order-to-audit',
+    repo: '',
     live: '', // optional live demo URL
     limit: 'Work in progress. Nutrition estimates are AI-generated and not medical advice.',
   },
@@ -24,7 +24,7 @@ export const projects = [
     d: "A personal iOS app for booking EV charging slots, built right after my full-stack internship to practice what I'd learned.",
     steps: ['Pick a station', 'Choose a time slot', 'Confirm the booking', 'Show it at the charger'],
     tags: ['iOS', 'Swift', 'Booking flow'],
-    repo: 'https://github.com/hariharan1731/order-to-audit',
+    repo: '',
     live: '', // optional live demo URL
     limit: 'Personal project, not published on the App Store.',
   },
@@ -33,7 +33,7 @@ export const projects = [
     d: 'A smart assistive mobility and sit-to-stand system for elderly and mobility-impaired users, designed for loads up to about 120 kg. Part of an IEEE EPICS community project.',
     steps: ['ESP32-S3 runs real-time safety', 'Raspberry Pi 5 handles vision', 'Linear actuator lifts the user', 'Hub motors drive the base'],
     tags: ['ESP32-S3', 'Raspberry Pi 5', 'Actuators', 'IEEE EPICS'],
-    repo: 'https://github.com/hariharan1731/order-to-audit',
+    repo: '',
     live: '', // optional live demo URL
     limit: 'Design and proposal stage. Not tested with users.',
   },
@@ -42,7 +42,7 @@ export const projects = [
     d: 'The ICMR Topic 55 proposal: a CNN-based screening approach trained across several public datasets, with heatmaps that show clinicians why it flagged a scan.',
     steps: ['Combine APTOS, EyePACS, IDRiD', 'Fine-tune a CNN', 'Explain with Grad-CAM', 'Shrink for edge devices'],
     tags: ['Python', 'CNN', 'Grad-CAM', 'Transfer learning'],
-    repo: 'https://github.com/hariharan1731/order-to-audit',
+    repo: '',
     live: '', // optional live demo URL
     limit: 'Proposal only. No model results are claimed.',
   },
@@ -51,7 +51,7 @@ export const projects = [
     d: "A lightweight HTML portal for NIT Trichy's Estate Maintenance Department. My dad logs quarters details himself and shares them with new faculty. It's built to run smoothly on a low-end phone.",
     steps: ['Open the map', 'Tap a quarter', 'Log its details', 'Share with new faculty'],
     tags: ['HTML', 'Low-end devices'],
-    repo: 'https://github.com/hariharan1731/order-to-audit',
+    repo: '',
     live: '', // optional live demo URL
     limit: "Built for one department's use, not a public product.",
   },
