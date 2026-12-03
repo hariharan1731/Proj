@@ -29,9 +29,9 @@ nav a:hover{color:var(--ink);border-color:var(--accent)}
 .hero{min-height:calc(100svh - 60px);display:flex;flex-direction:column;justify-content:center;padding:60px 0 40px}
 .hero h1{font-family:var(--display);font-weight:800;font-size:clamp(52px,11vw,148px);line-height:.92;letter-spacing:-.045em}
 .hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
-.hero h1 .ln span{display:block;transform:translateY(105%);animation:rise .9s cubic-bezier(.2,.8,.2,1) 1.4s forwards}
-.hero h1 .ln:nth-child(2) span{animation-delay:1.52s}
-.hero h1 .ln:nth-child(3) span{animation-delay:1.64s}
+.hero h1 .ln > span{display:block;transform:translateY(105%);animation:rise .9s cubic-bezier(.2,.8,.2,1) 1.4s forwards}
+.hero h1 .ln:nth-child(2) > span{animation-delay:1.52s}
+.hero h1 .ln:nth-child(3) > span{animation-delay:1.64s}
 .hero h1 .ln:nth-child(2){color:var(--accent)}
 @keyframes rise{to{transform:none}}
 .hero p.sub{max-width:46ch;margin-top:34px;font-size:19px;color:var(--mute)}
@@ -173,7 +173,7 @@ footer .end{margin-left:auto;color:var(--mute)}
 .toggle[aria-pressed="false"]{background:var(--ink);color:var(--paper)}
 
 /* ---- extra motion ---- */
-body[data-motion="off"] .hero h1 .ln span{transform:none}
+body[data-motion="off"] .hero h1 .ln > span{transform:none}
 #prog{position:fixed;top:0;left:0;right:0;height:3px;background:var(--accent);transform:scaleX(0);transform-origin:left;z-index:120;pointer-events:none}
 .gridbg{position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(var(--rule) 1px,transparent 1px),linear-gradient(90deg,var(--rule) 1px,transparent 1px);background-size:44px 44px;-webkit-mask-image:radial-gradient(circle 230px at var(--mx,50%) var(--my,35%),#000,transparent);mask-image:radial-gradient(circle 230px at var(--mx,50%) var(--my,35%),#000,transparent)}
 #ring{position:fixed;left:0;top:0;width:34px;height:34px;border:1.5px solid var(--accent);border-radius:50%;pointer-events:none;z-index:200;opacity:0;transition:width .25s,height .25s,background .25s,opacity .25s,margin .25s}
@@ -255,7 +255,7 @@ details.card[open] .body{animation:openb .45s cubic-bezier(.2,.8,.2,1)}
 @media (max-width:480px){.wrap{padding:0 20px}.process{grid-template-columns:1fr}.process div{border-right:0!important;border-bottom:1px solid var(--ink)}.process div:last-child{border-bottom:0}}
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important}
-  .hero h1 .ln span{transform:none}
+  .hero h1 .ln > span{transform:none}
   .proj .schem li{opacity:1;transform:none}
   .proj .schem ol::before{transform:none}
 }
