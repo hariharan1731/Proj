@@ -133,20 +133,27 @@ export default function App() {
             <Heading n="04">Experience and education</Heading>
             <div className="tl">
               <R as="article" i={0}>
+                <div className="when">Winter 2026</div>
+                <div>
+                  <h3>Software Developer Intern (provisionally selected)<small>Centre for Digital Infrastructure, NIT Tiruchirappalli</small></h3>
+                  <p>Selected after an individual shortlisting project, Order-to-Audit, a Java and Spring Boot system for orders, production and inventory.</p>
+                </div>
+              </R>
+              <R as="article" i={1}>
                 <div className="when">15 Jun – 14 Jul 2026</div>
                 <div>
                   <h3>Full-stack developer intern<small>Marcello, Trichy</small></h3>
                   <p>A month of hands-on full-stack work. I used what I learned afterwards in my own apps.</p>
                 </div>
               </R>
-              <R as="article" i={1}>
+              <R as="article" i={2}>
                 <div className="when">2025 – present</div>
                 <div>
                   <h3>Research group member<small>ICMR grant proposal, SRM IST Tiruchirappalli</small></h3>
                   <p>Wrote and expanded the Topic 55 proposal on AI-based diabetic retinopathy detection, working with the group's principal coordinator.</p>
                 </div>
               </R>
-              <R as="article" i={2}>
+              <R as="article" i={3}>
                 <div className="when">Jun 2025 – Jun 2029 (expected)</div>
                 <div>
                   <h3>B.Tech, Computer Science and AI<small>SRM Institute of Science and Technology, Tiruchirappalli Campus</small></h3>
