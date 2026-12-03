@@ -33,7 +33,7 @@ export default function App() {
 
       <header className="bar">
         <div className="wrap">
-          <a className="mark" href="#top" aria-label="Hariharan, home">hari<i>.</i></a>
+          <a className="mark" href="#top" aria-label="Hariharan, home">Hari<i>.</i></a>
           <span className="label loc">Tiruchirappalli, India · IST</span>
           <nav aria-label="Main">
             <a href="#work">Work</a><a href="#about">About</a><a href="#journey">Journey</a>
@@ -227,7 +227,7 @@ export default function App() {
 
       <footer>
         <div className="wrap">
-          <span className="mark">hari<i>.</i></span>
+          <span className="mark">Hari<i>.</i></span>
           <div className="soc">
             <a href={links.github} target="_blank" rel="noopener noreferrer">GitHub</a>
             <a href={links.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>

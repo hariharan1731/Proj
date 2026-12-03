@@ -54,7 +54,7 @@ export function Curtain() {
       <div className="cur-half l" />
       <div className="cur-half r" />
       <div className="cur-mid">
-        <b>hari<i>.</i></b>
+        <b>Hari<i>.</i></b>
         <div className="cur-bar"><i style={{ width: c + '%' }} /></div>
         <span id="cnt">{c}%</span>
       </div>
@@ -128,7 +128,7 @@ export function Play() {
   const tref = useRef(50)
   tref.current = tension
 
-  const chars = 'hari.'.split('')
+  const chars = 'Hari.'.split('')
   const els = useRef([])
   const st = useRef(chars.map(() => ({ x: 0, y: 0, vx: 0, vy: 0 })))
   const active = useRef(-1)
@@ -228,7 +228,7 @@ export function Play() {
         <Heading n="06">Play</Heading>
         <div className="play">
           <span className="label">Grab a letter and let go</span>
-          <div className="stage" ref={stageRef} role="group" aria-label="Draggable letters spelling hari.">
+          <div className="stage" ref={stageRef} role="group" aria-label="Draggable letters spelling Hari.">
             {chars.map((c, i) => (
               <span
                 key={i}
@@ -359,7 +359,7 @@ export function Orbit() {
   return (
     <R className="orbit-wrap">
       <div className="orbit" role="group" aria-label="Skills grouped in three rings">
-        <div className="core">hari<i>.</i></div>
+        <div className="core">Hari<i>.</i></div>
         {rings.map((g, gi) => (
           <Fragment key={g.name}>
             <div className="path" style={{ '--r': g.r + 'px' }} />
