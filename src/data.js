@@ -20,15 +20,6 @@ export const projects = [
     limit: 'Built for my application. No selection outcome is claimed.',
   },
   {
-    t: 'EVora', tag: 'Reserve. Charge. Arrive.', cat: ['Full stack', 'Mobile'],
-    d: 'An EV-charging aggregator with journey planning, built by Team EVora (Hariharan B, Navin B, Kailash R, Aravind S) for the YUVA MEGA-THON.',
-    steps: ['Plan the trip', 'Find chargers on route', 'Reserve a slot', 'Charge and arrive'],
-    tags: ['Product design', 'Team of 4', 'YUVA MEGA-THON'],
-    repo: '', // paste the GitHub URL, e.g. 'https://github.com/hariharan1731/my-fit'
-    live: '', // optional live demo URL
-    limit: 'Concept and pitch. No users or savings are claimed.',
-  },
-  {
     t: 'EV slot booking app', tag: 'Book a charger before you reach it.', cat: ['Mobile', 'Full stack'],
     d: "A personal iOS app for booking EV charging slots, built right after my full-stack internship to practice what I'd learned.",
     steps: ['Pick a station', 'Choose a time slot', 'Confirm the booking', 'Show it at the charger'],
@@ -75,7 +66,6 @@ export const skills = {
 export const wins = [
   { t: 'IEEE Student Member', s: 'IEEE Region 10, Madras Section', b: 'Active IEEE student membership, which I used for the EPICS in IEEE proposal below.' },
   { t: 'EPICS in IEEE: CareBot proposal', s: 'With Kailash R, Navin B and Vinson S', b: 'Proposed an assistive mobility project with Sree Sai Saran Trust in Sri Rangam, Tiruchirappalli as the community partner. Faculty advisor: Dr. Dhanasekaran K. This is a proposal, not an award.' },
-  { t: 'YUVA MEGA-THON entry', s: 'Team EVora', b: "Prepared the EVora concept in the competition's 12-slide format. No placement is claimed." },
   { t: 'Marcello internship', s: 'Full-stack developer, 15 Jun – 14 Jul 2026', b: 'A one-month internship.', link: '' } // paste the certificate URL in link,
 ]
 
